@@ -1,0 +1,570 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ITI-9months\\c#\\EFHospitalSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331152609_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260331152609_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\context\\hopspitalsystemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:context\\hopspitalsystemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\configuration\\appointmentconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:configuration\\appointmentconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331152436_FixCascade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260331152436_FixCascade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331152335_FixPendingChanges1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260331152335_FixPendingChanges1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331151838_FixPendingChanges.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260331151838_FixPendingChanges.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331151454_ssss2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260331151454_ssss2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\configuration\\patientconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:configuration\\patientconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\entities\\medicaldetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:entities\\medicaldetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331151049_ssss2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260331151049_ssss2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\configuration\\userconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:configuration\\userconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\configuration\\doctorconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:configuration\\doctorconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\configuration\\specialtyconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:configuration\\specialtyconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\configuration\\medicationconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:configuration\\medicationconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\configuration\\prescriptionconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:configuration\\prescriptionconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\configuration\\doctorscheduleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:configuration\\doctorscheduleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\configuration\\baseentityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:configuration\\baseentityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\entities\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:entities\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\entities\\doctorschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:entities\\doctorschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\entities\\prescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:entities\\prescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\entities\\medication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:entities\\medication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\entities\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:entities\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331123731_ssssl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260331123731_ssssl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331123557_ssss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260331123557_ssss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331123100_ss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260331123100_ss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|e:\\iti-9months\\c#\\efhospitalsystem\\efhospitalsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AF80C563-47EF-4145-A265-66EF44EABD98}|EFHospitalSystem.csproj|solutionrelative:efhospitalsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 323,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260331152609_InitCreate.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331152609_InitCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260331152609_InitCreate.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331152609_InitCreate.cs",
+              "RelativeToolTip": "Migrations\\20260331152609_InitCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:26:09.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260331152436_FixCascade.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331152436_FixCascade.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260331152436_FixCascade.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331152436_FixCascade.cs",
+              "RelativeToolTip": "Migrations\\20260331152436_FixCascade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:24:36.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260331152335_FixPendingChanges1.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331152335_FixPendingChanges1.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260331152335_FixPendingChanges1.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331152335_FixPendingChanges1.cs",
+              "RelativeToolTip": "Migrations\\20260331152335_FixPendingChanges1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:23:35.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppointmentConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\AppointmentConfig.cs",
+              "RelativeDocumentMoniker": "Configuration\\AppointmentConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\AppointmentConfig.cs",
+              "RelativeToolTip": "Configuration\\AppointmentConfig.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:41:10.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAAA4MzMzMzMrwA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T08:59:08.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HopspitalSystemDBContext.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Context\\HopspitalSystemDBContext.cs",
+              "RelativeDocumentMoniker": "Context\\HopspitalSystemDBContext.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Context\\HopspitalSystemDBContext.cs",
+              "RelativeToolTip": "Context\\HopspitalSystemDBContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:01:24.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260331151838_FixPendingChanges.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331151838_FixPendingChanges.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260331151838_FixPendingChanges.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331151838_FixPendingChanges.cs",
+              "RelativeToolTip": "Migrations\\20260331151838_FixPendingChanges.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAYwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:18:38.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260331151454_ssss2.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331151454_ssss2.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260331151454_ssss2.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331151454_ssss2.cs",
+              "RelativeToolTip": "Migrations\\20260331151454_ssss2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:14:54.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MedicalDetails.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\MedicalDetails.cs",
+              "RelativeDocumentMoniker": "Entities\\MedicalDetails.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\MedicalDetails.cs",
+              "RelativeToolTip": "Entities\\MedicalDetails.cs",
+              "ViewState": "AgIAAAUAAAAgMzMzMzMswBcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:56:01.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Appointment.cs",
+              "RelativeDocumentMoniker": "Entities\\Appointment.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Appointment.cs",
+              "RelativeToolTip": "Entities\\Appointment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T14:05:35.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DoctorConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\DoctorConfig.cs",
+              "RelativeDocumentMoniker": "Configuration\\DoctorConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\DoctorConfig.cs",
+              "RelativeToolTip": "Configuration\\DoctorConfig.cs",
+              "ViewState": "AgIAAAkAAABgZmZmZmYkwBAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:09:43.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\UserConfig.cs",
+              "RelativeDocumentMoniker": "Configuration\\UserConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\UserConfig.cs",
+              "RelativeToolTip": "Configuration\\UserConfig.cs",
+              "ViewState": "AgIAABAAAACgmZmZmZkrwB8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:59:41.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MedicationConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\MedicationConfig.cs",
+              "RelativeDocumentMoniker": "Configuration\\MedicationConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\MedicationConfig.cs",
+              "RelativeToolTip": "Configuration\\MedicationConfig.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:07:29.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SpecialtyConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\SpecialtyConfig.cs",
+              "RelativeDocumentMoniker": "Configuration\\SpecialtyConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\SpecialtyConfig.cs",
+              "RelativeToolTip": "Configuration\\SpecialtyConfig.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwBUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:08:36.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PatientConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\PatientConfig.cs",
+              "RelativeDocumentMoniker": "Configuration\\PatientConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\PatientConfig.cs",
+              "RelativeToolTip": "Configuration\\PatientConfig.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:09:07.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260331151049_ssss2.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331151049_ssss2.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260331151049_ssss2.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331151049_ssss2.cs",
+              "RelativeToolTip": "Migrations\\20260331151049_ssss2.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T15:10:49.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PrescriptionConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\PrescriptionConfig.cs",
+              "RelativeDocumentMoniker": "Configuration\\PrescriptionConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\PrescriptionConfig.cs",
+              "RelativeToolTip": "Configuration\\PrescriptionConfig.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:53:04.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DoctorScheduleConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\DoctorScheduleConfig.cs",
+              "RelativeDocumentMoniker": "Configuration\\DoctorScheduleConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\DoctorScheduleConfig.cs",
+              "RelativeToolTip": "Configuration\\DoctorScheduleConfig.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T14:19:02.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BaseEntityConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\BaseEntityConfig.cs",
+              "RelativeDocumentMoniker": "Configuration\\BaseEntityConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Configuration\\BaseEntityConfig.cs",
+              "RelativeToolTip": "Configuration\\BaseEntityConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:15:34.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Entities\\BaseEntity.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAEAAABgZmZmZmYwwAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T14:24:52.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Entities\\User.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\User.cs",
+              "RelativeToolTip": "Entities\\User.cs",
+              "ViewState": "AgIAAAkAAABAZmZmZmYmwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:44:06.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Doctor.cs",
+              "RelativeDocumentMoniker": "Entities\\Doctor.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Doctor.cs",
+              "RelativeToolTip": "Entities\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:45:14.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DoctorSchedule.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\DoctorSchedule.cs",
+              "RelativeDocumentMoniker": "Entities\\DoctorSchedule.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\DoctorSchedule.cs",
+              "RelativeToolTip": "Entities\\DoctorSchedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:57:03.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Prescription.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Prescription.cs",
+              "RelativeDocumentMoniker": "Entities\\Prescription.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Prescription.cs",
+              "RelativeToolTip": "Entities\\Prescription.cs",
+              "ViewState": "AgIAAAgAAAAwMzMzMzM7wAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:21:56.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Medication.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Medication.cs",
+              "RelativeDocumentMoniker": "Entities\\Medication.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Medication.cs",
+              "RelativeToolTip": "Entities\\Medication.cs",
+              "ViewState": "AgIAAAoAAAAgMzMzMzMrwAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:21:06.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Patient.cs",
+              "RelativeDocumentMoniker": "Entities\\Patient.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Patient.cs",
+              "RelativeToolTip": "Entities\\Patient.cs",
+              "ViewState": "AgIAAAEAAAAAMzMzMzMLwAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:51:37.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Specialty.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Specialty.cs",
+              "RelativeDocumentMoniker": "Entities\\Specialty.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Entities\\Specialty.cs",
+              "RelativeToolTip": "Entities\\Specialty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:47:58.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260331123731_ssssl.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331123731_ssssl.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260331123731_ssssl.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331123731_ssssl.cs",
+              "RelativeToolTip": "Migrations\\20260331123731_ssssl.cs",
+              "ViewState": "AgIAAIwAAAAAMDMzMzPzvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:37:31.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260331123557_ssss.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331123557_ssss.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260331123557_ssss.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331123557_ssss.cs",
+              "RelativeToolTip": "Migrations\\20260331123557_ssss.cs",
+              "ViewState": "AgIAAAgAAABwZmZmZmYswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:35:57.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260331123100_ss.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331123100_ss.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260331123100_ss.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\Migrations\\20260331123100_ss.cs",
+              "RelativeToolTip": "Migrations\\20260331123100_ss.cs",
+              "ViewState": "AgIAADMAAAAANDMzMzPzvwgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T12:31:00.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EFHospitalSystem.csproj",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\EFHospitalSystem\\EFHospitalSystem.csproj",
+              "RelativeDocumentMoniker": "EFHospitalSystem.csproj",
+              "ToolTip": "E:\\ITI-9months\\c#\\EFHospitalSystem\\EFHospitalSystem.csproj",
+              "RelativeToolTip": "EFHospitalSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-31T09:38:20.921Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 186,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 254,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

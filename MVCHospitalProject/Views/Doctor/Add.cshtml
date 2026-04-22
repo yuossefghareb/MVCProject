@@ -1,0 +1,110 @@
+﻿@using EFHospitalSystem.Entities
+@model ViewModel.Doctor.AddDoctorVM
+
+@{
+    ViewData["Title"] = "Add Doctor";
+ }
+
+<div class="card shadow-sm">
+    <div class="card-body">
+
+        
+        <form asp-controller="Doctor" asp-action="Add" method="post" enctype="multipart/form-data">
+
+            <div class="row">
+
+                <!-- Full Name -->
+                <div class="col-md-6 mb-3">
+                    <label asp-for="FullName" class="form-label"></label>
+                    <input asp-for="FullName" class="form-control" placeholder="Enter full name" />
+                    <span asp-validation-for="FullName" class="text-danger"></span>
+                </div>
+
+                <!-- National ID -->
+                <div class="col-md-6 mb-3">
+                    <label asp-for="NationalId" class="form-label"></label>
+                    <input asp-for="NationalId" class="form-control" />
+                    <span asp-validation-for="NationalId" class="text-danger"></span>
+                </div>
+
+                <!-- Date of Birth -->
+                <div class="col-md-6 mb-3">
+                    <label asp-for="DateOfBirth" class="form-label"></label>
+                    <input asp-for="DateOfBirth" type="date" class="form-control" />
+                    <span asp-validation-for="DateOfBirth" class="text-danger"></span>
+                </div>
+
+                <!-- Gender -->
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Gender" class="form-label"></label>
+                    <select asp-for="Gender" class="form-select">
+                        <option value="">-- Select Gender --</option>
+                        <option value="0">Male</option>
+                        <option value="1">Female</option>
+                    </select>
+                    <span asp-validation-for="Gender" class="text-danger"></span>
+                </div>
+
+                <!-- Profile Image -->
+                <div class="col-md-6 mb-3">
+                    <label asp-for="Attachment" class="form-label"></label>
+                    <input asp-for="Attachment" type="file" class="form-control" placeholder="Image URL" />
+                    <span asp-validation-for="Attachment" class="text-danger"></span>
+                </div>
+
+                <!-- Specialty -->
+                <div class="col-md-6 mb-3">
+                    <label asp-for="SpecialtyID" class="form-label"></label>
+                    <select asp-for="SpecialtyID"
+                            class="form-select"
+                            asp-items="ViewBag.Specialties">
+                        <option value="">-- Select Specialty --</option>
+                    </select>
+                    <span asp-validation-for="SpecialtyID" class="text-danger"></span>
+                </div>
+
+                <!-- License Number -->
+                <div class="col-md-6 mb-3">
+                    <label asp-for="LicenseNumber" class="form-label"></label>
+                    <input asp-for="LicenseNumber" class="form-control" />
+                    <span asp-validation-for="LicenseNumber" class="text-danger"></span>
+                </div>
+
+                <!-- Hire Date -->
+                <div class="col-md-6 mb-3">
+                    <label asp-for="HireDate" class="form-label"></label>
+                    <input asp-for="HireDate" type="date" class="form-control" />
+                    <span asp-validation-for="HireDate" class="text-danger"></span>
+                </div>
+
+                <!-- Hour Rate -->
+                <div class="col-md-6 mb-3">
+                    <label asp-for="HourRate" class="form-label"></label>
+                    <input asp-for="HourRate" class="form-control" />
+                    <span asp-validation-for="HourRate" class="text-danger"></span>
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="mt-4 d-flex justify-content-between">
+
+                <a asp-action="Index" class="btn btn-secondary">
+                    <i class="bi bi-arrow-left"></i> Back
+                </a>
+
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-check-circle"></i> Save
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+

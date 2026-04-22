@@ -1,0 +1,81 @@
+﻿@model IEnumerable<EFHospitalSystem.Entities.Appointment>
+@{
+    ViewData["Title"] = "My Appointments";
+    Layout = "~/Views/Shared/_PatientLayout.cshtml";
+}
+
+<div class="container mt-5">
+    <h3 class="fw-bold mb-4">My Appointments</h3>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info text-center py-4 rounded-3">
+            <i class="fas fa-calendar-times fa-3x mb-3 text-muted"></i>
+            <h5>You have no upcoming appointments.</h5>
+            <a asp-action="BookAppointment" class="btn btn-primary mt-2">Book an Appointment Now</a>
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var item in Model)
+            {
+                var isPast = item.DoctorSchedule.StartTime < DateTime.Now;
+                var canCancel = item.DoctorSchedule.StartTime > DateTime.Now.AddHours(2) && item.status == EFHospitalSystem.Entities.Status.Scheduled;
+
+                <div class="col-md-6 mb-4" id="appointment-@item.ID">
+                    <div class="card appointment-card p-3 @(item.status == EFHospitalSystem.Entities.Status.Cancelled ? "border-danger opacity-75" : (isPast ? "border-secondary" : "border-success"))">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="mb-0 fw-bold">Dr. @item.DoctorSchedule.Doctor.User.FullName</h5>
+                            <span class="badge @(item.status == EFHospitalSystem.Entities.Status.Cancelled ? "bg-danger" : "bg-primary")">
+                                @item.status.ToString()
+                            </span>
+                        </div>
+                        <p class="text-muted mb-1"><i class="fas fa-stethoscope"></i> Specialty: @item.DoctorSchedule.Doctor.Specialty.Name</p>
+                        <p class="mb-2"><i class="far fa-clock text-primary"></i> @item.DoctorSchedule.StartTime.ToString("dddd, MMMM dd, yyyy - hh:mm tt")</p>
+
+                        @if (canCancel)
+                        {
+                            <div class="text-end mt-2">
+                                <button class="btn btn-sm btn-outline-danger" onclick="cancelAppointment(@item.ID)">
+                                    <i class="fas fa-times"></i> Cancel Appointment
+                                </button>
+                            </div>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        function cancelAppointment(id) {
+            if (confirm('Are you sure you want to cancel this appointment?')) {
+                var reason = prompt("Please enter a reason for cancellation (optional):", "");
+
+                if (reason !== null) {
+                    $.post('/Patient/CancelAppointment', { id: id, reason: reason }, function (response) {
+                        if (response.success) {
+                            alert(response.message);
+                            location.reload();
+                        } else {
+                            alert('Error: ' + response.message);
+                        }
+                    }).fail(function() {
+                        alert('An error occurred while connecting to the server.');
+                    });
+                }
+            }
+        }
+    </script>
+}

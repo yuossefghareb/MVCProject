@@ -1,0 +1,168 @@
+﻿@using ViewModel.User
+@model DoctorRegisterViewModel
+@{
+    ViewData["Title"] = "Register as Doctor";
+    Layout = "~/Views/Shared/_LoginLayout.cshtml";
+}
+
+<div class="container py-4">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card shadow-lg border-0 rounded-4">
+                <div class="card-header bg-gradient-primary text-white text-center py-4 rounded-top-4">
+                    <h2 class="mb-0">🏥 Join MedCore</h2>
+                    <p class="mb-0 mt-2">Create your account to get started with smart healthcare</p>
+                </div>
+                <div class="card-body p-5">
+                    <!-- Role Selection Tabs -->
+                    <div class="text-center mb-4">
+                        <div class="btn-group" role="group">
+                            <a asp-action="RegisterPatient" class="btn btn-outline-primary px-4">
+                                👤 Patient
+                            </a>
+                            <a asp-action="RegisterDoctor" class="btn btn-primary px-4">
+                                👨‍⚕️ Doctor
+                            </a>
+                        </div>
+                    </div>
+
+                    <form asp-action="RegisterDoctor" method="post" enctype="multipart/form-data">
+                        <div asp-validation-summary="All" class="alert alert-danger"></div>
+
+                        <!-- Account Information Section -->
+                        <h5 class="mb-3"><i class="fas fa-key"></i> Account Information</h5>
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="Username" class="form-label fw-bold">Username *</label>
+                                <input asp-for="Username" class="form-control" placeholder="Choose a username" />
+                                <span asp-validation-for="Username" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="Email" class="form-label fw-bold">Email *</label>
+                                <input asp-for="Email" type="email" class="form-control" placeholder="your@email.com" />
+                                <span asp-validation-for="Email" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <label asp-for="NationalId" class="form-label fw-bold">National ID *</label>
+                                <input asp-for="NationalId" class="form-control" placeholder="14 digits" />
+                                <span asp-validation-for="NationalId" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="Password" class="form-label fw-bold">Password *</label>
+                                <input asp-for="Password" type="password" class="form-control" placeholder="Minimum 6 characters" />
+                                <span asp-validation-for="Password" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="ConfirmPassword" class="form-label fw-bold">Confirm Password *</label>
+                                <input asp-for="ConfirmPassword" type="password" class="form-control" placeholder="Retype password" />
+                                <span asp-validation-for="ConfirmPassword" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <!-- Personal Information Section -->
+                        <h5 class="mb-3 mt-4"><i class="fas fa-user-circle"></i> Personal Information</h5>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="FullName" class="form-label fw-bold">Full Name *</label>
+                                <input asp-for="FullName" class="form-control" placeholder="Enter your full name" />
+                                <span asp-validation-for="FullName" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label asp-for="DateOfBirth" class="form-label fw-bold">Date of Birth *</label>
+                                <input asp-for="DateOfBirth" type="date" class="form-control" />
+                                <span asp-validation-for="DateOfBirth" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <label asp-for="Gender" class="form-label fw-bold">Gender *</label>
+                                <select asp-for="Gender" class="form-select">
+                                    <option value="">Select gender</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                </select>
+                                <span asp-validation-for="Gender" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="ProfileImage" class="form-label fw-bold">Profile Image</label>
+                            <input asp-for="ProfileImage" type="file" class="form-control" accept="image/*" />
+                            <small class="text-muted">Optional - JPG, PNG, GIF (Max 5MB)</small>
+                        </div>
+
+                        <!-- Professional Details Section -->
+                        <hr class="my-4" />
+                        <h5 class="mb-3"><i class="fas fa-briefcase"></i> Professional Details</h5>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="SpecialtyID" class="form-label fw-bold">Specialty *</label>
+                                <select asp-for="SpecialtyID" class="form-select">
+                                    <option value="">-- Select Specialty --</option>
+                                    @if (Model.Specialties != null && Model.Specialties.Any())
+                                    {
+                                        @foreach (var spec in Model.Specialties)
+                                        {
+                                            <option value="@spec.ID">@spec.Name</option>
+                                        }
+                                    }
+                                    else
+                                    {
+                                        <option value="" disabled>No specialties available</option>
+                                    }
+                                </select>
+                                <span asp-validation-for="SpecialtyID" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="LicenseNumber" class="form-label fw-bold">License Number *</label>
+                                <input asp-for="LicenseNumber" class="form-control" placeholder="e.g. CRD-2024-1187" />
+                                <span asp-validation-for="LicenseNumber" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="YearsOfExperience" class="form-label fw-bold">Years of Experience</label>
+                                <input asp-for="YearsOfExperience" type="number" class="form-control" min="0" max="60" />
+                                <span asp-validation-for="YearsOfExperience" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="HourRate" class="form-label fw-bold">Hourly Rate ($)</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">$</span>
+                                    <input asp-for="HourRate" type="number" step="5" class="form-control" min="10" max="1000" />
+                                </div>
+                                <span asp-validation-for="HourRate" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        @* <div class="mb-4">
+                            <label asp-for="Bio" class="form-label fw-bold">Bio</label>
+                            <textarea asp-for="Bio" class="form-control" rows="3"
+                                      placeholder="Brief professional bio (optional)"></textarea>
+                        </div> *@
+
+                        <button type="submit" class="btn btn-primary btn-lg w-100">
+                            <i class="fas fa-user-md"></i> Register as Doctor
+                        </button>
+                    </form>
+
+                    <div class="text-center mt-4">
+                        <p class="mb-0">
+                            Already have an account?
+                            <a asp-action="Login" class="text-decoration-none">Login here</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

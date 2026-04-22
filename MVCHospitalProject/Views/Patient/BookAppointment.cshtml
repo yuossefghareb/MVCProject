@@ -1,0 +1,186 @@
+﻿@model ViewModel.Appointment.BookAppointmentViewModel
+@{
+    ViewData["Title"] = "Book Appointment";
+    Layout = "~/Views/Shared/_PatientLayout.cshtml";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-sm border-0" style="border-radius: 15px;">
+        <div class="card-body p-5">
+            <h3 class="fw-bold mb-4">Book a Medical Appointment</h3>
+
+            @if (TempData["ErrorMessage"] != null)
+            {
+                <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+            }
+            @if (TempData["SuccessMessage"] != null)
+            {
+                <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+            }
+
+            <form asp-action="BookAppointment" method="post">
+                @Html.AntiForgeryToken()
+
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Select Specialty</label>
+                        <select id="SpecialtyId" class="form-select" required>
+                            <option value="">-- Select Specialty --</option>
+                            @foreach (var spec in Model.Specialties)
+                            {
+                                <option value="@spec.ID">@spec.Name</option>
+                            }
+                        </select>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Select Doctor</label>
+                        <select id="DoctorId" class="form-select" disabled required>
+                            <option value="">-- Please select a specialty first --</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Appointment Date</label>
+                        <input type="date" id="AppointmentDate" class="form-control"
+                               min="@DateTime.Now.ToString("yyyy-MM-dd")" disabled required />
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <label class="form-label fw-bold">Available Time</label>
+                        <!-- ✅ إضافة asp-for بشكل صحيح -->
+                        <select asp-for="ScheduleId" id="ScheduleId" class="form-select" disabled required>
+                            <option value="">-- Please select a doctor and date --</option>
+                        </select>
+                        <span asp-validation-for="ScheduleId" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="text-end">
+                    <button type="submit" class="btn btn-book" id="submitBtn" disabled>
+                        <i class="fas fa-calendar-check"></i> Confirm Booking
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<style>
+    .btn-book {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border: none;
+        color: white;
+        padding: 12px 30px;
+        border-radius: 10px;
+        font-weight: 600;
+        transition: all 0.3s;
+    }
+
+        .btn-book:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+            color: white;
+        }
+
+        .btn-book:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+    .form-select:focus, .form-control:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+    }
+</style>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        $(document).ready(function () {
+            // 1. On Specialty change, fetch Doctors
+            $('#SpecialtyId').change(function () {
+                var specialtyId = $(this).val();
+                var doctorSelect = $('#DoctorId');
+
+                doctorSelect.empty().append('<option value="">-- Loading... --</option>');
+                $('#AppointmentDate, #ScheduleId, #submitBtn').prop('disabled', true);
+                $('#ScheduleId').val(''); // Clear schedule selection
+
+                if (specialtyId) {
+                    $.get('/Patient/GetDoctorsBySpecialty', { specialtyId: specialtyId }, function (data) {
+                        doctorSelect.empty().append('<option value="">-- Select Doctor --</option>');
+                        if (data.length > 0) {
+                            $.each(data, function (index, doctor) {
+                                doctorSelect.append($('<option/>', {
+                                    value: doctor.id,
+                                    text: doctor.fullName + ' (Experience: ' + doctor.experience + ' years) - $' + doctor.hourRate
+                                }));
+                            });
+                            doctorSelect.prop('disabled', false);
+                        } else {
+                            doctorSelect.append('<option value="">-- No doctors available for this specialty --</option>');
+                        }
+                    });
+                } else {
+                    doctorSelect.empty().append('<option value="">-- Please select a specialty first --</option>');
+                }
+            });
+
+            // 2. Enable Date selection when a Doctor is chosen
+            $('#DoctorId').change(function () {
+                if ($(this).val()) {
+                    $('#AppointmentDate').prop('disabled', false);
+                } else {
+                    $('#AppointmentDate, #ScheduleId, #submitBtn').prop('disabled', true);
+                    $('#ScheduleId').val('');
+                }
+            });
+
+            // 3. On Date change, fetch Available Time Slots
+            $('#AppointmentDate').change(function () {
+                var doctorId = $('#DoctorId').val();
+                var date = $(this).val();
+                var scheduleSelect = $('#ScheduleId');
+
+                scheduleSelect.empty().append('<option value="">-- Loading... --</option>');
+                scheduleSelect.prop('disabled', true);
+                $('#submitBtn').prop('disabled', true);
+
+                if (doctorId && date) {
+                    $.get('/Patient/GetAvailableTimeSlots', { doctorId: doctorId, date: date }, function (data) {
+                        scheduleSelect.empty();
+                        if (data.length > 0) {
+                            scheduleSelect.append('<option value="">-- Select Time Slot --</option>');
+                            $.each(data, function (index, slot) {
+                                scheduleSelect.append($('<option/>', {
+                                    value: slot.scheduleId,
+                                    text: slot.displayTime
+                                }));
+                            });
+                            scheduleSelect.prop('disabled', false);
+                        } else {
+                            scheduleSelect.append('<option value="">-- No time slots available on this date --</option>');
+                        }
+                    }).fail(function() {
+                        scheduleSelect.empty().append('<option value="">-- Error loading time slots --</option>');
+                    });
+                }
+            });
+
+            // 4. Enable Submit button when a Time Slot is chosen
+            $('#ScheduleId').change(function () {
+                var selectedValue = $(this).val();
+                $('#submitBtn').prop('disabled', !selectedValue || selectedValue === '');
+
+                // Optional: Show selected time in console for debugging
+                if (selectedValue && selectedValue !== '') {
+                    console.log('Selected Schedule ID:', selectedValue);
+                }
+            });
+        });
+    </script>
+}

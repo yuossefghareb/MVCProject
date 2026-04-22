@@ -1,0 +1,140 @@
+﻿@model List<EFHospitalSystem.Entities.Patient>
+@{
+    ViewData["Title"] = "My Patients";
+    Layout = "_DoctorLayout";
+    var patientStats = ViewBag.PatientStats as Dictionary<int, MVCHospitalProject.Controllers.PatientStats>;
+    var searchTerm = ViewBag.SearchTerm as string;
+}
+
+<div class="container-fluid">
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+        <div>
+            <h2 class="fw-bold mb-0">
+                <i class="fas fa-users text-primary"></i> My Patients
+            </h2>
+            <p class="text-muted mt-1">Manage your patient list and medical records</p>
+        </div>
+    </div>
+
+    <!-- Search -->
+    <div class="card shadow-sm border-0 rounded-3 mb-4">
+        <div class="card-body">
+            <form method="get" class="row g-3">
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <input type="text" name="search" class="form-control" placeholder="Search by name or national ID..." value="@searchTerm" />
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-search"></i> Search
+                        </button>
+                        @if (!string.IsNullOrEmpty(searchTerm))
+                        {
+                            <a asp-action="Patients" class="btn btn-secondary">
+                                <i class="fas fa-times"></i> Clear
+                            </a>
+                        }
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Patients List -->
+    <div class="card shadow-sm border-0 rounded-3">
+        <div class="card-body p-0">
+            @if (Model.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                        <thead class="bg-light">
+                            <tr>
+                                <th>Patient</th>
+                                <th>Contact Info</th>
+                                <th>Total Visits</th>
+                                <th>Last Visit</th>
+                                <th>Prescriptions</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var patient in Model)
+                            {
+                                var stats = patientStats?.ContainsKey(patient.Id) == true ? patientStats[patient.Id] : null;
+                                <tr>
+                                    <td>
+                                        <div class="d-flex align-items-center gap-3">
+                                            <div class="patient-avatar">
+                                                @if (!string.IsNullOrEmpty(patient.User?.ProfileImage))
+                                                {
+                                                    <img src="@patient.User.ProfileImage" alt="Patient" class="rounded-circle" width="50" height="50">
+                                                }
+                                                else
+                                                {
+                                                    <div class="avatar-placeholder bg-gradient-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                                                        @patient.User?.FullName?.FirstOrDefault()
+                                                    </div>
+                                                }
+                                            </div>
+                                            <div>
+                                                <div class="fw-bold">@patient.User?.FullName</div>
+                                                <small class="text-muted">ID: @patient.User?.NationalId</small>
+                                                <div class="mt-1">
+                                                    <span class="badge bg-secondary">@patient.BloodType</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div><i class="fas fa-phone"></i> @(patient.User?.PhoneNumber ?? "N/A")</div>
+                                        <div><i class="fas fa-envelope"></i> @(patient.User?.Email ?? "N/A")</div>
+                                    </td>
+                                    <td>
+                                        <div class="fw-bold text-primary">@(stats?.TotalVisits ?? 0)</div>
+                                        <small>appointments</small>
+                                    </td>
+                                    <td>
+                                        @if (stats?.LastVisit != default)
+                                        {
+                                            <div>@stats.LastVisit.ToString("MMM dd, yyyy")</div>
+                                            <small>@stats.LastVisit.ToString("hh:mm tt")</small>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted">No visits</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        <div class="fw-bold text-success">@(stats?.TotalPrescriptions ?? 0)</div>
+                                        <small>prescriptions</small>
+                                    </td>
+                                    <td>
+                                        <a asp-action="PatientMedicalHistory" asp-route-patientId="@patient.Id" class="btn btn-sm btn-primary">
+                                            <i class="fas fa-notes-medical"></i> History
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="text-center py-5">
+                    <i class="fas fa-users-slash fa-3x text-muted mb-3"></i>
+                    <p class="text-muted">No patients found</p>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<style>
+    .bg-gradient-primary {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+    .patient-avatar img, .avatar-placeholder {
+        object-fit: cover;
+    }
+</style>

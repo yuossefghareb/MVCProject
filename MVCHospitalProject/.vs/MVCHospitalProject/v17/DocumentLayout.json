@@ -1,0 +1,862 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\patient\\bookappointment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\patient\\bookappointment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CFEF6B7-D750-4153-A516-7613DD1DFCA9}|..\\ViewModel\\ViewModel.csproj|e:\\iti-9months\\c#\\mvcproject\\viewmodel\\appointment\\bookappointmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\doctor\\appointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\doctor\\appointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\configuration\\doctorscheduleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\patient\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\patient\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\doctor\\myschedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\doctor\\myschedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\shared\\_doctorlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\shared\\_doctorlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\doctor\\patients.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\doctor\\patients.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\doctor\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\doctor\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\patient\\myappointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\patient\\myappointments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\shared\\_patientlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\shared\\_patientlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\migrations\\hopspitalsystemdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\migrations\\20260412201425_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\account\\registerdoctor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\account\\registerdoctor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\account\\registerpatient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\account\\registerpatient.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CFEF6B7-D750-4153-A516-7613DD1DFCA9}|..\\ViewModel\\ViewModel.csproj|e:\\iti-9months\\c#\\mvcproject\\viewmodel\\viewmodel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\context\\hopspitalsystemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\specialtyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\ispecialtyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\data\\roleseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\efhospitalsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\entities\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\doctor\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\doctor\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CFEF6B7-D750-4153-A516-7613DD1DFCA9}|..\\ViewModel\\ViewModel.csproj|e:\\iti-9months\\c#\\mvcproject\\viewmodel\\doctor\\adddoctorvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CFEF6B7-D750-4153-A516-7613DD1DFCA9}|..\\ViewModel\\ViewModel.csproj|e:\\iti-9months\\c#\\mvcproject\\viewmodel\\user\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\idoctorschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CFEF6B7-D750-4153-A516-7613DD1DFCA9}|..\\ViewModel\\ViewModel.csproj|e:\\iti-9months\\c#\\mvcproject\\viewmodel\\user\\patientregisterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\views\\doctor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:views\\doctor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\configuration\\doctorconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\configuration\\userconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\prescriptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\iprescriptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\medicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\imedicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{672D4627-664F-48A3-AFB3-2D687DCBFABC}|..\\Repositories\\Repositories.csproj|e:\\iti-9months\\c#\\mvcproject\\repositories\\doctorschedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|e:\\iti-9months\\c#\\mvcproject\\mvchospitalproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C786C3A2-A80D-4802-87B4-9D0EFB12C262}|MVCHospitalProject.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\configuration\\specialtyconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98050D6-F7BF-47B7-A906-6C15C20392FD}|..\\EFHospitalSystem\\EFHospitalSystem.csproj|e:\\iti-9months\\c#\\mvcproject\\efhospitalsystem\\migrations\\20260413123042_addcreatedattouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 323,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookAppointmentViewModel.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\ViewModel\\Appointment\\BookAppointmentViewModel.cs",
+              "RelativeDocumentMoniker": "..\\ViewModel\\Appointment\\BookAppointmentViewModel.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\ViewModel\\Appointment\\BookAppointmentViewModel.cs",
+              "RelativeToolTip": "..\\ViewModel\\Appointment\\BookAppointmentViewModel.cs",
+              "ViewState": "AgIAAB0AAABgZmZmZmY2wDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T21:23:58.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookAppointment.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Patient\\BookAppointment.cshtml",
+              "RelativeDocumentMoniker": "Views\\Patient\\BookAppointment.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Patient\\BookAppointment.cshtml",
+              "RelativeToolTip": "Views\\Patient\\BookAppointment.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T12:55:47.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DoctorController.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "Controllers\\DoctorController.cs",
+              "ViewState": "AgIAAGAAAAAAMzMzMzMVwK8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:52:25.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PatientController.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "Controllers\\PatientController.cs",
+              "ViewState": "AgIAADMAAADAmZmZmZkwwG0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T14:09:14.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Appointments.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\Appointments.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctor\\Appointments.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\Appointments.cshtml",
+              "RelativeToolTip": "Views\\Doctor\\Appointments.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T20:50:08.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DoctorScheduleConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Configuration\\DoctorScheduleConfig.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Configuration\\DoctorScheduleConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Configuration\\DoctorScheduleConfig.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Configuration\\DoctorScheduleConfig.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T21:15:57.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Patient\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Patient\\Dashboard.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Patient\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Patient\\Dashboard.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T12:31:37.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_DoctorLayout.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Shared\\_DoctorLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_DoctorLayout.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Shared\\_DoctorLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_DoctorLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T20:42:39.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Entities\\Appointment.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Entities\\Appointment.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Entities\\Appointment.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Entities\\Appointment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:33:13.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MySchedule.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\MySchedule.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctor\\MySchedule.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\MySchedule.cshtml",
+              "RelativeToolTip": "Views\\Doctor\\MySchedule.cshtml",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAYwJUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T20:43:27.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Patients.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\Patients.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctor\\Patients.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\Patients.cshtml",
+              "RelativeToolTip": "Views\\Doctor\\Patients.cshtml",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAMwG4AAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T20:50:49.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MyAppointments.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Patient\\MyAppointments.cshtml",
+              "RelativeDocumentMoniker": "Views\\Patient\\MyAppointments.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Patient\\MyAppointments.cshtml",
+              "RelativeToolTip": "Views\\Patient\\MyAppointments.cshtml",
+              "ViewState": "AgIAACwAAADAMjMzMzMbwAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T12:56:53.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctor\\Dashboard.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Doctor\\Dashboard.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAcwFUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T14:08:31.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_PatientLayout.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Shared\\_PatientLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_PatientLayout.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Shared\\_PatientLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_PatientLayout.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAowGkAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T14:06:50.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HopspitalSystemDBContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Migrations\\HopspitalSystemDBContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Migrations\\HopspitalSystemDBContextModelSnapshot.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Migrations\\HopspitalSystemDBContextModelSnapshot.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Migrations\\HopspitalSystemDBContextModelSnapshot.cs",
+              "ViewState": "AgIAADQCAAAAzczMzMwkwMUCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:47:53.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAADAAAAAAmZmZmZktwCUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T15:15:07.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260412201425_init.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Migrations\\20260412201425_init.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Migrations\\20260412201425_init.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Migrations\\20260412201425_init.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Migrations\\20260412201425_init.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:14:26.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegisterPatient.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Account\\RegisterPatient.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\RegisterPatient.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Account\\RegisterPatient.cshtml",
+              "RelativeToolTip": "Views\\Account\\RegisterPatient.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAYwJsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T22:00:56.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegisterDoctor.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Account\\RegisterDoctor.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\RegisterDoctor.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Account\\RegisterDoctor.cshtml",
+              "RelativeToolTip": "Views\\Account\\RegisterDoctor.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T21:01:54.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Entities\\Patient.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Entities\\Patient.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Entities\\Patient.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Entities\\Patient.cs",
+              "ViewState": "AgIAAAMAAACgmZmZmZkVwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T19:14:01.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ViewModel.csproj",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\ViewModel\\ViewModel.csproj",
+              "RelativeDocumentMoniker": "..\\ViewModel\\ViewModel.csproj",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\ViewModel\\ViewModel.csproj",
+              "RelativeToolTip": "..\\ViewModel\\ViewModel.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T20:41:04.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ISpecialtyRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\ISpecialtyRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\ISpecialtyRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\ISpecialtyRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\ISpecialtyRepository.cs",
+              "ViewState": "AgIAAAYAAABgZmZmZmYkwA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:13:54.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HopspitalSystemDBContext.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Context\\HopspitalSystemDBContext.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Context\\HopspitalSystemDBContext.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Context\\HopspitalSystemDBContext.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Context\\HopspitalSystemDBContext.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAawDwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T19:12:21.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SpecialtyRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\SpecialtyRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\SpecialtyRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\SpecialtyRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\SpecialtyRepository.cs",
+              "ViewState": "AgIAABMAAACgzMzMzMwuwCwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:16:03.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EFHospitalSystem.csproj",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\EFHospitalSystem.csproj",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\EFHospitalSystem.csproj",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\EFHospitalSystem.csproj",
+              "RelativeToolTip": "..\\EFHospitalSystem\\EFHospitalSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-13T12:58:08.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAC4AAACAmJmZmZkrwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:59:00.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\PatientRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\PatientRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\PatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T20:39:12.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RoleSeeder.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Data\\RoleSeeder.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Data\\RoleSeeder.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Data\\RoleSeeder.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Data\\RoleSeeder.cs",
+              "ViewState": "AgIAAAsAAACgmZmZmZkwwBIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:58:36.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20260413123042_AddCreatedAtToUser.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Migrations\\20260413123042_AddCreatedAtToUser.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Migrations\\20260413123042_AddCreatedAtToUser.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Migrations\\20260413123042_AddCreatedAtToUser.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Migrations\\20260413123042_AddCreatedAtToUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T12:30:42.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IDoctorRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\IDoctorRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\IDoctorRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\IDoctorRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\IDoctorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:00:36.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-13T11:19:34.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\Add.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctor\\Add.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\Add.cshtml",
+              "RelativeToolTip": "Views\\Doctor\\Add.cshtml",
+              "ViewState": "AgIAADIAAAAANDMzMzMbwD0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-11T18:20:27.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Entities\\Doctor.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Entities\\Doctor.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Entities\\Doctor.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Entities\\Doctor.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T11:04:07.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AddDoctorVM.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\ViewModel\\Doctor\\AddDoctorVM.cs",
+              "RelativeDocumentMoniker": "..\\ViewModel\\Doctor\\AddDoctorVM.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\ViewModel\\Doctor\\AddDoctorVM.cs",
+              "RelativeToolTip": "..\\ViewModel\\Doctor\\AddDoctorVM.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAlwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T19:53:00.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "login.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Account\\login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\login.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Account\\login.cshtml",
+              "RelativeToolTip": "Views\\Account\\login.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAowEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T22:20:04.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\ViewModel\\User\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "..\\ViewModel\\User\\LoginViewModel.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\ViewModel\\User\\LoginViewModel.cs",
+              "RelativeToolTip": "..\\ViewModel\\User\\LoginViewModel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:41:17.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IDoctorScheduleRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\IDoctorScheduleRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\IDoctorScheduleRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\IDoctorScheduleRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\IDoctorScheduleRepository.cs",
+              "ViewState": "AgIAAAoAAADAzMzMzMwYwBEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T20:51:09.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PatientRegisterViewModel.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\ViewModel\\User\\PatientRegisterViewModel.cs",
+              "RelativeDocumentMoniker": "..\\ViewModel\\User\\PatientRegisterViewModel.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\ViewModel\\User\\PatientRegisterViewModel.cs",
+              "RelativeToolTip": "..\\ViewModel\\User\\PatientRegisterViewModel.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T22:15:07.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T21:36:30.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Doctor\\Index.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Doctor\\Index.cshtml",
+              "RelativeToolTip": "Views\\Doctor\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-11T17:15:10.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAEAAAAAMzMzMzMbwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-11T17:06:06.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UserConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Configuration\\UserConfig.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Configuration\\UserConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Configuration\\UserConfig.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Configuration\\UserConfig.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowCIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:03:25.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DoctorConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Configuration\\DoctorConfig.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Configuration\\DoctorConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Configuration\\DoctorConfig.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Configuration\\DoctorConfig.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:04:32.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IMedicationRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\IMedicationRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\IMedicationRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\IMedicationRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\IMedicationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T20:53:46.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AppointmentRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\AppointmentRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\AppointmentRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\AppointmentRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\AppointmentRepository.cs",
+              "ViewState": "AgIAAAwAAACAZmZmZmYkwDAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T20:53:10.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "PrescriptionRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\PrescriptionRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\PrescriptionRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\PrescriptionRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\PrescriptionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwA0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T20:55:23.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "MedicationRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\MedicationRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\MedicationRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\MedicationRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\MedicationRepository.cs",
+              "ViewState": "AgIAACcAAACAmZmZmZklwCkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T20:54:07.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IPrescriptionRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\IPrescriptionRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\IPrescriptionRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\IPrescriptionRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\IPrescriptionRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T20:54:44.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IAppointmentRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\IAppointmentRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\IAppointmentRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\IAppointmentRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\IAppointmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T20:52:44.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DoctorScheduleRepository.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\DoctorScheduleRepository.cs",
+              "RelativeDocumentMoniker": "..\\Repositories\\DoctorScheduleRepository.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\Repositories\\DoctorScheduleRepository.cs",
+              "RelativeToolTip": "..\\Repositories\\DoctorScheduleRepository.cs",
+              "ViewState": "AgIAAA8AAACAZmZmZmYkwCwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T20:51:45.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\MVCHospitalProject\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-10T17:26:12.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Program.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Program.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Program.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Program.cs",
+              "ViewState": "AgIAAAMAAABAZmZmZmYkwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T17:28:56.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "SpecialtyConfig.cs",
+              "DocumentMoniker": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Configuration\\SpecialtyConfig.cs",
+              "RelativeDocumentMoniker": "..\\EFHospitalSystem\\Configuration\\SpecialtyConfig.cs",
+              "ToolTip": "E:\\ITI-9months\\c#\\MVCProject\\EFHospitalSystem\\Configuration\\SpecialtyConfig.cs",
+              "RelativeToolTip": "..\\EFHospitalSystem\\Configuration\\SpecialtyConfig.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAASwA8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:55:42.784Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 186,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 254,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+﻿```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Hospital System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- Custom Style -->
+    <style>
+        body {
+            background-color: #F5F7FA;
+        }
+
+        .sidebar {
+            width: 240px;
+            height: 100vh;
+            position: fixed;
+            background-color: #2A7FFF;
+            color: white;
+        }
+
+        .sidebar a {
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            display: block;
+        }
+
+        .sidebar a:hover {
+            background-color: #1e63cc;
+        }
+
+        .main-content {
+            margin-left: 240px;
+            padding: 20px;
+        }
+
+        .navbar {
+            margin-left: 240px;
+            background-color: white;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .card {
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h4 class="text-center py-3">🏥 Hospital</h4>
+
+        <a asp-controller="Home" asp-action="Index">
+            <i class="bi bi-speedometer2"></i> Dashboard
+        </a>
+
+        <a asp-controller="Doctor" asp-action="Index">
+            <i class="bi bi-person-badge"></i> Doctors
+        </a>
+
+        <a asp-controller="Patient" asp-action="Index">
+            <i class="bi bi-people"></i> Patients
+        </a>
+
+        <a asp-controller="Appointment" asp-action="Index">
+            <i class="bi bi-calendar-check"></i> Appointments
+        </a>
+
+        <a asp-controller="DoctorSchedule" asp-action="Index">
+            <i class="bi bi-clock"></i> Schedules
+        </a>
+
+        <a asp-controller="Medication" asp-action="Index">
+            <i class="bi bi-capsule"></i> Medications
+        </a>
+
+        <a asp-controller="Prescription" asp-action="Index">
+            <i class="bi bi-file-medical"></i> Prescriptions
+        </a>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg px-4">
+        <div class="container-fluid">
+
+            <span class="navbar-brand fw-bold">Dashboard</span>
+
+            <div class="ms-auto d-flex align-items-center">
+
+                <!-- User Info -->
+                <span class="me-3">Hello, Admin</span>
+
+                <!-- Profile Image -->
+                <img src="https://via.placeholder.com/40"
+                     class="rounded-circle"
+                     width="40"
+                     height="40" />
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <!-- Page Header -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2>@ViewData["Title"]</h2>
+
+            <!-- Optional Add Button -->
+            @RenderSection("Actions", required: false)
+        </div>
+
+        <!-- Content -->
+        <div class="container-fluid">
+            @RenderBody()
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center mt-4 mb-3">
+        <small>© 2026 Hospital System</small>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    @RenderSection("Scripts", required: false)
+
+</body>
+</html>
+```

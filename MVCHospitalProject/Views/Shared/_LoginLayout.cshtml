@@ -1,0 +1,204 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MedCore</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* تنسيق الكارد */
+        .card {
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+            .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            }
+
+        /* تنسيق الـ Header */
+        .bg-gradient-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        /* تنسيق الأزرار */
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+            .btn-primary:hover {
+                background: linear-gradient(135deg, #5a67d8 0%, #6b46a0 100%);
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+            }
+
+        .btn-success {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+            .btn-success:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(56, 239, 125, 0.4);
+            }
+
+        /* تنسيق الحقول */
+        .form-control, .form-select {
+            border-radius: 10px;
+            border: 2px solid #e0e0e0;
+            padding: 12px 15px;
+            transition: all 0.3s ease;
+        }
+
+            .form-control:focus, .form-select:focus {
+                border-color: #667eea;
+                box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+            }
+
+        .form-label {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        /* تنسيق الأخطاء */
+        .text-danger {
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        .alert-danger {
+            background-color: #f8d7da;
+            border: none;
+            border-radius: 10px;
+            color: #721c24;
+        }
+
+        /* تنسيق الأزرار في التبويبات */
+        .btn-group .btn {
+            border-radius: 30px;
+            padding: 10px 25px;
+            margin: 0 5px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-group .btn-outline-primary {
+            border: 2px solid #667eea;
+            color: #667eea;
+        }
+
+            .btn-group .btn-outline-primary:hover {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                transform: translateY(-2px);
+            }
+
+        /* تنسيق الخط الفاصل */
+        hr {
+            background: linear-gradient(90deg, transparent, #667eea, transparent);
+            height: 2px;
+            border: none;
+        }
+
+        /* تنسيق الرسوم المتحركة */
+       
+
+        .card {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+
+        /* تنسيق الـ Footer */
+        .footer-text {
+            text-align: center;
+            margin-top: 30px;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 14px;
+        }
+
+        /* تنسيق الـ Radio Buttons */
+        .form-check {
+            padding-left: 30px;
+        }
+
+        .form-check-input:checked {
+            background-color: #667eea;
+            border-color: #667eea;
+        }
+
+        /* تنسيق الـ Alert */
+        .alert {
+            border-radius: 10px;
+            border: none;
+        }
+
+        /* Loading animation */
+        .btn:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        @RenderBody()
+
+        <div class="footer-text">
+            <i class="fas fa-heart" style="color: #ff6b6b;"></i> MedCore Healthcare System
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/3.2.12/jquery.validate.unobtrusive.min.js"></script>
+
+    <!-- Loading spinner script -->
+    <script>
+        // Add loading spinner to forms when submitting
+        $(document).ready(function() {
+            $('form').on('submit', function() {
+                var btn = $(this).find('button[type="submit"]');
+                if (btn.length) {
+                    var originalText = btn.html();
+                    btn.html('<i class="fas fa-spinner fa-spin"></i> Loading...');
+                    btn.prop('disabled', true);
+
+                    // Store original text to restore if needed
+                    btn.data('original-text', originalText);
+                }
+            });
+        });
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

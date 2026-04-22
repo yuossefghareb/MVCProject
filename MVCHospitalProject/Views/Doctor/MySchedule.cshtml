@@ -1,0 +1,406 @@
+﻿@model MVCHospitalProject.Controllers.DoctorScheduleViewModel
+@{
+    ViewData["Title"] = "My Schedule";
+    Layout = "~/Views/Shared/_DoctorLayout.cshtml";
+}
+
+<div class="container-fluid">
+    <!-- Header Section -->
+    <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+        <div>
+            <h2 class="fw-bold mb-0">
+                <i class="fas fa-calendar-week text-primary"></i> Weekly Schedule
+            </h2>
+            <p class="text-muted mt-1">Manage your availability for patient appointments</p>
+        </div>
+        <div class="btn-group">
+            <a asp-action="MySchedule" asp-route-date="@Model.CurrentDate.AddDays(-7).ToString("yyyy-MM-dd")"
+               class="btn btn-outline-primary">
+                <i class="fas fa-chevron-left"></i> Prev Week
+            </a>
+            <span class="btn btn-primary disabled">
+                <i class="fas fa-calendar-alt"></i>
+                @Model.WeekDays.First().Date.ToString("MMM dd") - @Model.WeekDays.Last().Date.ToString("MMM dd")
+            </span>
+            <a asp-action="MySchedule" asp-route-date="@Model.CurrentDate.AddDays(7).ToString("yyyy-MM-dd")"
+               class="btn btn-outline-primary">
+                Next Week <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Legend -->
+    <div class="row mb-3">
+        <div class="col-12">
+            <div class="d-flex gap-3 flex-wrap">
+                <div class="d-flex align-items-center">
+                    <div class="bg-success text-white p-2 rounded me-2" style="width: 30px; height: 30px;"></div>
+                    <span>Available (Your schedule)</span>
+                </div>
+                <div class="d-flex align-items-center">
+                    <div class="bg-danger text-white p-2 rounded me-2" style="width: 30px; height: 30px;"></div>
+                    <span>Booked (Patient appointment)</span>
+                </div>
+                <div class="d-flex align-items-center">
+                    <div class="border border-dashed p-2 rounded me-2" style="width: 30px; height: 30px;"></div>
+                    <span>Add new time slot</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Schedule Table -->
+    <div class="card shadow-sm border-0 rounded-3 mb-5">
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-bordered text-center mb-0" style="table-layout: fixed; min-width: 800px;">
+                    <thead class="bg-light">
+                        <tr>
+                            <th style="width: 100px; background-color: #f8f9fa;">Time</th>
+                            @foreach (var day in Model.WeekDays)
+                            {
+                                <th class="@(day.IsToday ? "bg-primary text-white" : "")" style="background-color: @(day.IsToday ? "#667eea" : "#f8f9fa");">
+                                    <div>@day.DayName</div>
+                                    <div class="small">@day.Month @day.DayNumber</div>
+                                    @if (day.IsToday)
+                                    {
+                                        <span class="badge bg-light text-primary mt-1">Today</span>
+                                    }
+                                </th>
+                            }
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var slot in Model.TimeSlots)
+                        {
+                            <tr>
+                                <td class="align-middle fw-bold text-muted bg-light">
+                                    <i class="fas fa-clock me-1"></i> @slot.DisplayTime
+                                </td>
+                                @foreach (var day in Model.WeekDays)
+                                {
+                                    // التحقق مما إذا كان هناك موعد مسجل في هذا الوقت وهذا اليوم
+                                    var scheduleDate = day.Date.Date + slot.StartTime;
+                                    var currentSchedule = Model.Schedules.FirstOrDefault(s => s.StartTime == scheduleDate);
+
+                                    // التحقق إذا كان الوقت قد مضى
+                                    var isPastTime = scheduleDate < DateTime.Now;
+
+                                    <td class="align-middle p-1" style="height: 75px; background-color: @(isPastTime && currentSchedule == null ? "#f5f5f5" : "white")">
+                                        @if (currentSchedule != null)
+                                        {
+                                            if (currentSchedule.IsBooked)
+                                            {
+                                                // Booked slot
+                                                var appointment = Model.Appointments.ContainsKey(currentSchedule.ID)
+                                                ? Model.Appointments[currentSchedule.ID] : null;
+
+                                                <div class="position-relative h-100">
+                                                    <div class="bg-danger text-white rounded p-2 shadow-sm h-100 d-flex flex-column justify-content-center">
+                                                        <i class="fas fa-user-check mb-1"></i>
+                                                        <strong style="font-size: 0.75rem;">Booked</strong>
+                                                        @if (appointment != null)
+                                                        {
+                                                            <small class="mt-1" style="font-size: 0.7rem;">
+                                                                @appointment.Patient?.User?.FullName?.Split(' ').First()
+                                                            </small>
+                                                            <a href="@Url.Action("AppointmentDetails", new { id = appointment.ID })"
+                                                               class="stretched-link text-white"
+                                                               title="View appointment details">
+                                                                <i class="fas fa-eye"></i>
+                                                            </a>
+                                                        }
+                                                    </div>
+                                                </div>
+                                            }
+                                            else
+                                            {
+                                                // Available slot (doctor's schedule)
+                                                <div class="bg-success text-white rounded p-2 shadow-sm h-100 d-flex flex-column justify-content-center position-relative">
+                                                    <i class="fas fa-check-circle mb-1"></i>
+                                                    <strong style="font-size: 0.8rem;">Available</strong>
+                                                    <small style="font-size: 0.7rem;">(Click to remove)</small>
+                                                    <button class="btn btn-sm btn-light text-danger position-absolute top-0 end-0 m-1 p-0 px-1 rounded-circle"
+                                                            style="font-size: 0.7rem;"
+                                                            onclick="removeSchedule(@currentSchedule.ID, event)">
+                                                        <i class="fas fa-times"></i>
+                                                    </button>
+                                                </div>
+                                            }
+                                        }
+                                        else
+                                        {
+                                            if (isPastTime)
+                                            {
+                                                // Past time - cannot add
+                                                <div class="text-muted p-2">
+                                                    <i class="fas fa-history"></i>
+                                                    <small>Past</small>
+                                                </div>
+                                            }
+                                            else
+                                            {
+                                                // Add button
+                                                <button class="btn btn-outline-secondary w-100 h-100 rounded-3"
+                                                        style="border-style: dashed; min-height: 70px;"
+                                                        onclick="addSchedule('@day.Date.ToString("yyyy-MM-dd")', '@slot.StartTime.ToString()', '@slot.EndTime.ToString()')">
+                                                    <i class="fas fa-plus text-muted"></i>
+                                                    <br />
+                                                    <small class="text-muted">Add slot</small>
+                                                </button>
+                                            }
+                                        }
+                                    </td>
+                                }
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Working Hours Summary -->
+    <div class="card shadow-sm border-0 rounded-3">
+        <div class="card-header bg-white">
+            <h5 class="mb-0">
+                <i class="fas fa-chart-simple text-info"></i> Working Hours Summary
+            </h5>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label class="fw-bold">Total Hours This Week:</label>
+                        <span class="ms-2 text-primary fw-bold">
+                            @{
+                                var totalHours = Model.Schedules.Where(s => !s.IsBooked).Sum(s => (s.EndTime - s.StartTime).TotalHours);
+                            }
+                            @totalHours.ToString("0.0") hours
+                        </span>
+                    </div>
+                    <div class="mb-3">
+                        <label class="fw-bold">Available Slots:</label>
+                        <span class="ms-2 text-success fw-bold">
+                            @Model.Schedules.Count(s => !s.IsBooked) slots
+                        </span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label class="fw-bold">Booked Appointments:</label>
+                        <span class="ms-2 text-danger fw-bold">
+                            @Model.Schedules.Count(s => s.IsBooked) appointments
+                        </span>
+                    </div>
+                    <div class="mb-3">
+                        <label class="fw-bold">Estimated Earnings:</label>
+                        <span class="ms-2 text-success fw-bold">
+                            $@((Model.Schedules.Count(s => s.IsBooked) * 50).ToString("N0"))
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .border-dashed {
+        border-style: dashed !important;
+    }
+
+    .btn-outline-secondary:hover {
+        background-color: #e3f2fd;
+        border-color: #667eea;
+    }
+
+        .btn-outline-secondary:hover i {
+            color: #667eea !important;
+        }
+
+    .bg-success {
+        background: linear-gradient(135deg, #28a745 0%, #20c997 100%) !important;
+    }
+
+    .bg-danger {
+        background: linear-gradient(135deg, #dc3545 0%, #fd7e14 100%) !important;
+    }
+
+    .stretched-link:hover {
+        opacity: 0.8;
+    }
+
+    table th, table td {
+        vertical-align: middle;
+    }
+
+    .btn-group .btn {
+        border-radius: 8px;
+        margin: 0 2px;
+    }
+</style>
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        // الحصول على Anti Forgery Token من الـ form
+        var token = $('input[name="__RequestVerificationToken"]').val();
+
+        function addSchedule(date, startTime, endTime) {
+            // التحقق من صحة البيانات
+            if (!date || !startTime || !endTime) {
+                Swal.fire('Error!', 'Missing required data', 'error');
+                return;
+            }
+
+            // إظهار رسالة التحميل
+            Swal.fire({
+                title: 'Adding schedule...',
+                text: 'Please wait',
+                allowOutsideClick: false,
+                didOpen: () => {
+                    Swal.showLoading();
+                }
+            });
+
+            // إرسال الطلب
+            $.ajax({
+                url: '/Doctor/AddSchedule',
+                type: 'POST',
+                data: {
+                    __RequestVerificationToken: token,
+                    date: date,
+                    startTime: startTime,
+                    endTime: endTime
+                },
+                dataType: 'json',
+                success: function (response) {
+                    if (response.success) {
+                        Swal.fire({
+                            title: 'Success!',
+                            text: response.message,
+                            icon: 'success',
+                            timer: 1500,
+                            showConfirmButton: false
+                        }).then(() => {
+                            location.reload();
+                        });
+                    } else {
+                        Swal.fire({
+                            title: 'Error!',
+                            text: response.message,
+                            icon: 'error'
+                        });
+                    }
+                },
+                error: function (xhr, status, error) {
+                    console.log('Error:', xhr.responseText);
+                    let errorMessage = 'An error occurred while adding schedule';
+                    try {
+                        const response = JSON.parse(xhr.responseText);
+                        if (response.message) errorMessage = response.message;
+                    } catch(e) {}
+
+                    Swal.fire({
+                        title: 'Error!',
+                        text: errorMessage,
+                        icon: 'error'
+                    });
+                }
+            });
+        }
+
+        function removeSchedule(scheduleId, event) {
+            if (event) {
+                event.stopPropagation();
+            }
+
+            if (!scheduleId) {
+                Swal.fire('Error!', 'Invalid schedule ID', 'error');
+                return;
+            }
+
+            Swal.fire({
+                title: 'Remove Schedule?',
+                text: "Are you sure you want to remove this time slot?",
+                icon: 'warning',
+                showCancelButton: true,
+                confirmButtonColor: '#dc3545',
+                cancelButtonColor: '#6c757d',
+                confirmButtonText: 'Yes, remove it!',
+                cancelButtonText: 'Cancel'
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    Swal.fire({
+                        title: 'Removing...',
+                        text: 'Please wait',
+                        allowOutsideClick: false,
+                        didOpen: () => {
+                            Swal.showLoading();
+                        }
+                    });
+
+                    $.ajax({
+                        url: '/Doctor/RemoveSchedule',
+                        type: 'POST',
+                        data: {
+                            __RequestVerificationToken: token,
+                            scheduleId: scheduleId
+                        },
+                        dataType: 'json',
+                        success: function (response) {
+                            if (response.success) {
+                                Swal.fire({
+                                    title: 'Removed!',
+                                    text: response.message,
+                                    icon: 'success',
+                                    timer: 1500,
+                                    showConfirmButton: false
+                                }).then(() => {
+                                    location.reload();
+                                });
+                            } else {
+                                Swal.fire({
+                                    title: 'Error!',
+                                    text: response.message,
+                                    icon: 'error'
+                                });
+                            }
+                        },
+                        error: function (xhr, status, error) {
+                            let errorMessage = 'An error occurred while removing schedule';
+                            try {
+                                const response = JSON.parse(xhr.responseText);
+                                if (response.message) errorMessage = response.message;
+                            } catch(e) {}
+
+                            Swal.fire({
+                                title: 'Error!',
+                                text: errorMessage,
+                                icon: 'error'
+                            });
+                        }
+                    });
+                }
+            });
+        }
+
+        // إضافة التحقق من Anti Forgery Token لجميع طلبات AJAX
+        $.ajaxSetup({
+            beforeSend: function(xhr, settings) {
+                if (settings.type === 'POST' && !settings.url.includes('__RequestVerificationToken')) {
+                    // إضافة التوكن للطلبات التي لا تحتوي عليه
+                    if (!settings.data || !settings.data.includes('__RequestVerificationToken')) {
+                        var token = $('input[name="__RequestVerificationToken"]').val();
+                        if (token) {
+                            settings.data = settings.data
+                                ? settings.data + '&__RequestVerificationToken=' + encodeURIComponent(token)
+                                : '__RequestVerificationToken=' + encodeURIComponent(token);
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+}

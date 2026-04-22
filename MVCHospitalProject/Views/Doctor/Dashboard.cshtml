@@ -1,0 +1,86 @@
+﻿@model MVCHospitalProject.Controllers.DoctorDashboardViewModel
+@{
+    ViewData["Title"] = "Dashboard";
+    Layout = "~/Views/Shared/_DoctorLayout.cshtml";
+}
+
+<div class="row mb-4 align-items-center">
+    <div class="col-md-8">
+        <h2 class="fw-bold">@Model.WelcomeMessage, Dr. @Model.Doctor.User.FullName!</h2>
+        <p class="text-muted">Here is your summary for @Model.TodayDate.ToString("dddd, MMMM dd, yyyy")</p>
+    </div>
+    <div class="col-md-4 text-end">
+        <a asp-action="MySchedule" class="btn btn-primary"><i class="fas fa-plus"></i> Manage Schedule</a>
+    </div>
+</div>
+
+<div class="row g-4 mb-5">
+    <div class="col-md-3">
+        <div class="stat-card p-4" style="background: linear-gradient(135deg, #36D1DC 0%, #5B86E5 100%);">
+            <h5><i class="fas fa-calendar-day"></i> Today</h5>
+            <h2 class="fw-bold mb-0">@Model.Stats.TodayAppointments</h2>
+            <small>Appointments</small>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stat-card p-4" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+            <h5><i class="fas fa-users"></i> Total Patients</h5>
+            <h2 class="fw-bold mb-0">@Model.Stats.TotalPatients</h2>
+            <small>Treated</small>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stat-card p-4" style="background: linear-gradient(135deg, #FF8008 0%, #FFC837 100%);">
+            <h5><i class="fas fa-clock"></i> Upcoming</h5>
+            <h2 class="fw-bold mb-0">@Model.Stats.UpcomingAppointments</h2>
+            <small>Next 7 Days</small>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stat-card p-4" style="background: linear-gradient(135deg, #8E2DE2 0%, #4A00E0 100%);">
+            <h5><i class="fas fa-wallet"></i> Earnings</h5>
+            <h2 class="fw-bold mb-0">$@Model.Stats.TotalEarnings</h2>
+            <small>Completed Appointments</small>
+        </div>
+    </div>
+</div>
+
+<div class="card shadow-sm border-0" style="border-radius: 15px;">
+    <div class="card-header bg-white border-0 pt-4 pb-0">
+        <h4 class="fw-bold mb-0">Today's Appointments</h4>
+    </div>
+    <div class="card-body">
+        @if (!Model.TodayAppointments.Any())
+        {
+            <div class="alert alert-light text-center">No appointments scheduled for today.</div>
+        }
+        else
+        {
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Time</th>
+                            <th>Patient Name</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var appt in Model.TodayAppointments)
+                        {
+                            <tr>
+                                <td><span class="badge bg-secondary">@appt.DoctorSchedule.StartTime.ToString("hh:mm tt")</span></td>
+                                <td>@appt.Patient.User.FullName</td>
+                                <td><span class="badge bg-primary">@appt.status</span></td>
+                                <td>
+                                    <a asp-action="AppointmentDetails" asp-route-id="@appt.ID" class="btn btn-sm btn-outline-primary">View Details</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    </div>
+</div>

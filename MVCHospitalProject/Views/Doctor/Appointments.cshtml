@@ -1,0 +1,147 @@
+﻿@using EFHospitalSystem.Entities
+@model List<EFHospitalSystem.Entities.Appointment>
+@{
+    ViewData["Title"] = "Appointments";
+    Layout = "_DoctorLayout";
+    var currentStatus = ViewBag.CurrentStatus as string ?? "upcoming";
+    var currentDate = ViewBag.CurrentDate as DateTime?;
+}
+
+<div class="container-fluid">
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+        <div>
+            <h2 class="fw-bold mb-0">
+                <i class="fas fa-calendar-check text-primary"></i> Appointments
+            </h2>
+            <p class="text-muted mt-1">Manage all your patient appointments</p>
+        </div>
+        <div class="btn-group">
+            <a asp-action="Appointments" asp-route-status="upcoming"
+               class="btn @(currentStatus == "upcoming" ? "btn-primary" : "btn-outline-primary")">
+                <i class="fas fa-clock"></i> Upcoming
+            </a>
+            <a asp-action="Appointments" asp-route-status="today"
+               class="btn @(currentStatus == "today" ? "btn-primary" : "btn-outline-primary")">
+                <i class="fas fa-calendar-day"></i> Today
+            </a>
+            <a asp-action="Appointments" asp-route-status="completed"
+               class="btn @(currentStatus == "completed" ? "btn-primary" : "btn-outline-primary")">
+                <i class="fas fa-check-circle"></i> Completed
+            </a>
+            <a asp-action="Appointments" asp-route-status="cancelled"
+               class="btn @(currentStatus == "cancelled" ? "btn-primary" : "btn-outline-primary")">
+                <i class="fas fa-times-circle"></i> Cancelled
+            </a>
+        </div>
+    </div>
+
+    <!-- Filter by Date -->
+    <div class="card shadow-sm border-0 rounded-3 mb-4">
+        <div class="card-body">
+            <form method="get" class="row g-3 align-items-end">
+                <div class="col-md-3">
+                    <label class="form-label fw-bold">Filter by Date</label>
+                    <input type="date" name="date" class="form-control" value="@currentDate?.ToString("yyyy-MM-dd")" />
+                </div>
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-filter"></i> Filter
+                    </button>
+                    <a asp-action="Appointments" asp-route-status="@currentStatus" class="btn btn-secondary">
+                        <i class="fas fa-redo"></i> Reset
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Appointments List -->
+    <div class="card shadow-sm border-0 rounded-3">
+        <div class="card-body p-0">
+            @if (Model.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                        <thead class="bg-light">
+                            <tr>
+                                <th>Date & Time</th>
+                                <th>Patient</th>
+                                <th>Contact</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var app in Model)
+                            {
+                                <tr>
+                                    <td>
+                                        <div class="fw-bold">@app.DoctorSchedule.StartTime.ToString("MMM dd, yyyy")</div>
+                                        <small class="text-muted">@app.DoctorSchedule.StartTime.ToString("hh:mm tt")</small>
+                                    </td>
+                                    <td>
+                                        <div class="d-flex align-items-center gap-2">
+                                            <div class="patient-avatar">
+                                                @if (!string.IsNullOrEmpty(app.Patient.User?.ProfileImage))
+                                                {
+                                                    <img src="@app.Patient.User.ProfileImage" alt="Patient" class="rounded-circle" width="40" height="40">
+                                                }
+                                                else
+                                                {
+                                                    <div class="avatar-placeholder bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                                        @app.Patient.User?.FullName?.FirstOrDefault()
+                                                    </div>
+                                                }
+                                            </div>
+                                            <div>
+                                                <div class="fw-bold">@app.Patient.User?.FullName</div>
+                                                <small class="text-muted">ID: @app.Patient.User?.NationalId</small>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div><i class="fas fa-phone"></i> @app.Patient.User?.PhoneNumber</div>
+                                        <div><i class="fas fa-envelope"></i> @app.Patient.User?.Email</div>
+                                    </td>
+                                    <td>
+                                        @if (app.status == Status.Scheduled)
+                                        {
+                                            <span class="badge bg-warning">Scheduled</span>
+                                        }
+                                        else if (app.status == Status.Completed)
+                                        {
+                                            <span class="badge bg-success">Completed</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">Cancelled</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        <a asp-action="AppointmentDetails" asp-route-id="@app.ID" class="btn btn-sm btn-primary">
+                                            <i class="fas fa-eye"></i> View
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="text-center py-5">
+                    <i class="fas fa-calendar-times fa-3x text-muted mb-3"></i>
+                    <p class="text-muted">No appointments found</p>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<style>
+    .patient-avatar img, .avatar-placeholder {
+        object-fit: cover;
+    }
+</style>
